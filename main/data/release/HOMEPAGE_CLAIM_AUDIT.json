@@ -12,9 +12,9 @@
  "items": [
   {
    "spec": "INST-HOME-EN",
-   "version": "1.4.0",
+   "version": "1.5.1",
    "section": "lead",
-   "text": "An evidence-conscious reference project for sulfur chemistry: chemical names, their possible meanings, and the sources needed to tell a supported definition from an assumption.",
+   "text": "A documented German scientific term. An eight-letter .com. A distinctive name for the next generation of sulfur chemistry and materials intelligence.",
    "has_governed_value": false,
    "claim_class": "intro",
    "status": "not_a_factual_claim",
@@ -22,129 +22,109 @@
   },
   {
    "spec": "INST-HOME-EN",
-   "version": "1.4.0",
-   "section": "The question behind our name",
-   "text": "Bisulfid and bisulfide differ by one letter. That similarity alone cannot establish a shared chemical meaning or a standard translation. Before treating two terms as equivalent, we ask what entity a source names, what language it covers and whether it is describing usage or recommending nomenclature.",
+   "version": "1.5.1",
+   "section": "A name with a scientific past",
+   "text": "Bisulfid is attested in German specialist vocabulary, not a fabricated brand spelling. Langenscheidt lists it in its chemistry translation entry for disulfide; Unseld's medical dictionary records the German term opposite the French bisulfure. A historical German edition of William Ramsay's Moderne Chemie also uses the word in a molybdenum sulfide discussion.",
    "has_governed_value": false,
-   "claim_class": "terminology_boundary",
+   "claim_class": "documentary_lexical",
    "status": "verified",
-   "basis": "Matches the lexical/evidence separation established by KO-BISULFID-TERMINOLOGY-001 without asserting chemical synonymy."
+   "basis": "Directly verified on 2026-12-13: Langenscheidt chemistry entry, Unseld printed page 45, and Ramsay printed page 186. Source attribution only; no chemical equivalence or normative status inferred."
   },
   {
    "spec": "INST-HOME-EN",
-   "version": "1.4.0",
-   "section": "The question behind our name",
-   "text": "The BISULFID research method keeps dictionary definitions, database synonyms, standards and technical uses distinct. It records what the cited source actually supports and leaves an unresolved interpretation open instead of filling the gap with a confident-sounding guess.",
+   "version": "1.5.1",
+   "section": "A name with a scientific past",
+   "text": "These references establish documentary usage, not a universal chemical definition or a preferred contemporary nomenclature. The name can stand for an interdisciplinary scientific brand without implying that every similar sulfur term denotes the same substance.",
    "has_governed_value": false,
-   "claim_class": "terminology_boundary",
+   "claim_class": "documentary_lexical",
    "status": "verified",
-   "basis": "Matches the lexical/evidence separation established by KO-BISULFID-TERMINOLOGY-001 without asserting chemical synonymy."
+   "basis": "Directly verified on 2026-12-13: Langenscheidt chemistry entry, Unseld printed page 45, and Ramsay printed page 186. Source attribution only; no chemical equivalence or normative status inferred."
   },
   {
    "spec": "INST-HOME-EN",
-   "version": "1.4.0",
-   "section": "Different sources answer different questions",
-   "text": "A dictionary documents recorded meanings. A chemical database associates terms and synonyms with an identified record. A nomenclature recommendation supplies naming conventions for specified chemical entities. Primary research can report experimentally measured properties of particular material forms. These sources are not interchangeable.",
+   "version": "1.5.1",
+   "section": "Concepts the name could support",
+   "text": "Materials science and nanotechnology — a research or knowledge platform focused on sulfide materials, layered materials, catalytic research, energy storage and next-generation electronics.",
    "has_governed_value": false,
-   "claim_class": "source_method",
-   "status": "verified",
-   "basis": "Distinguishes authoritative dictionary, chemical-database, nomenclature and primary-research uses; no new species claims."
+   "claim_class": "conceptual_use",
+   "status": "not_a_factual_claim",
+   "basis": "Illustrative future application areas; not operating services or performance claims."
   },
   {
    "spec": "INST-HOME-EN",
-   "version": "1.4.0",
-   "section": "Different sources answer different questions",
-   "text": "A synonym in a database is not necessarily a preferred systematic name. A word missing from a particular dictionary is not proved absent from every technical text. BISULFID is designed to make these distinctions visible where they matter to the reader.",
+   "version": "1.5.1",
+   "section": "Concepts the name could support",
+   "text": "Industrial chemistry and mineral intelligence — a specialist information brand for sulfur compounds, mining and metallurgy, industrial materials, specialty chemicals, and responsible procurement knowledge.",
    "has_governed_value": false,
-   "claim_class": "source_method",
-   "status": "verified",
-   "basis": "Distinguishes authoritative dictionary, chemical-database, nomenclature and primary-research uses; no new species claims."
+   "claim_class": "conceptual_use",
+   "status": "not_a_factual_claim",
+   "basis": "Illustrative future application areas; not operating services or performance claims."
   },
   {
    "spec": "INST-HOME-EN",
-   "version": "1.4.0",
-   "section": "How evidence becomes a reference",
-   "text": "A defensible reference links each substantive statement to an identifiable source and an appropriate passage, record field or measured value. It records its provenance and the scope in which it is admissible. Where two measurements arise from different studies, the original conditions and reporting precision remain part of the explanation.",
+   "version": "1.5.1",
+   "section": "Concepts the name could support",
+   "text": "Biochemistry and pharmaceutical research — a reference, data or education platform exploring sulfur chemistry, disulfide bonds and molecular structures.",
    "has_governed_value": false,
-   "claim_class": "governed_method",
-   "status": "verified",
-   "basis": "Matches the source/evidence/claim separation and documentary-review disclosure implemented in Release-01."
+   "claim_class": "conceptual_use",
+   "status": "not_a_factual_claim",
+   "basis": "Illustrative future application areas; not operating services or performance claims."
   },
   {
    "spec": "INST-HOME-EN",
-   "version": "1.4.0",
-   "section": "How evidence becomes a reference",
-   "text": "BISULFID distinguishes documentary verification from independent human peer review, and technical evidence checks from publication authorization. Neither a citation list nor an automated validation badge should be mistaken for proof that an external specialist has signed off on every claim.",
+   "version": "1.5.1",
+   "section": "Concepts the name could support",
+   "text": "Scientific information and AI — a technical terminology resource, multilingual knowledge graph, reference intelligence platform, research discovery product or scientific publishing brand. These are potential applications, not operating services or claims about chemical performance.",
    "has_governed_value": false,
-   "claim_class": "governed_method",
-   "status": "verified",
-   "basis": "Matches the source/evidence/claim separation and documentary-review disclosure implemented in Release-01."
+   "claim_class": "conceptual_use",
+   "status": "not_a_factual_claim",
+   "basis": "Illustrative future application areas; not operating services or performance claims."
   },
   {
    "spec": "INST-HOME-EN",
-   "version": "1.4.0",
-   "section": "Identity, structure and material form",
-   "text": "A chemical formula does not describe every structural form and property of a material. A reference to a bulk crystal, a polytype or a single layer can require different supporting data. Reporting a value without its scope makes the claim less useful, even when the number itself was transcribed correctly.",
+   "version": "1.5.1",
+   "section": "An existing digital asset, not just a name",
+   "text": "The offer brings together the .com domain and a developed sulfur-chemistry reference architecture, including an existing English and German corpus, terminology structure, design system, and source-governance work. The earlier project is preserved for a prospective buyer's assessment.",
    "has_governed_value": false,
-   "claim_class": "scientific_scope",
+   "claim_class": "asset_scope",
    "status": "verified",
-   "basis": "Describes material-form limits of the MoS2 research object without presenting its draft as an authorized public reference."
+   "basis": "Existing public EN/DE pages and repository terminology/design/source framework confirmed; no claims of complete peer review."
   },
   {
    "spec": "INST-HOME-EN",
-   "version": "1.4.0",
-   "section": "Identity, structure and material form",
-   "text": "The atlas develops scientifically focused compound records with this distinction in mind. An internal draft is not represented here as a published, reviewed reference; older public pages may predate the present evidence checks. The project favors improving appropriate existing pages over issuing several lightly rewritten copies.",
+   "version": "1.5.1",
+   "section": "An existing digital asset, not just a name",
+   "text": "The asset is not represented as a fully peer-reviewed database or a proven commercial business. A buyer can assess the existing public project and agree the scope and rights of deliverables in the acquisition agreement.",
    "has_governed_value": false,
-   "claim_class": "scientific_scope",
+   "claim_class": "asset_scope",
    "status": "verified",
-   "basis": "Describes material-form limits of the MoS2 research object without presenting its draft as an authorized public reference."
+   "basis": "Existing public EN/DE pages and repository terminology/design/source framework confirmed; no claims of complete peer review."
   },
   {
    "spec": "INST-HOME-EN",
-   "version": "1.4.0",
-   "section": "English and German reference questions",
-   "text": "A German technical expression cannot be validated simply by translating a similar English word. German lexicography and usage sometimes require their own evidence and distinctions. The German entry page therefore addresses terminology questions for German-language readers rather than presenting a word-for-word imitation of the English gateway.",
-   "has_governed_value": false,
-   "claim_class": "language_scope",
-   "status": "verified",
-   "basis": "EN/DE pages have reciprocal distinct native-language editorial tasks; no fabricated scientific translation."
-  },
-  {
-   "spec": "INST-HOME-EN",
-   "version": "1.4.0",
-   "section": "English and German reference questions",
-   "text": "Both languages are organized around the same editorial discipline: identify the question, cite the relevant source, distinguish established information from open interpretation, and avoid inventing chemical equivalence or unnecessary sibling URLs.",
-   "has_governed_value": false,
-   "claim_class": "language_scope",
-   "status": "verified",
-   "basis": "EN/DE pages have reciprocal distinct native-language editorial tasks; no fabricated scientific translation."
-  },
-  {
-   "spec": "INST-HOME-EN",
-   "version": "1.4.0",
-   "section": "Publisher and limits",
-   "text": "BISULFID is a reference initiative of Sohadot (sohadot.com). Naming IUPAC, dictionaries, databases, publishers or research institutions as evidence sources does not imply sponsorship, endorsement or organizational affiliation. The site does not claim an independent expert assessment that has not taken place.",
+   "version": "1.5.1",
+   "section": "Available for acquisition",
+   "text": "Sohadot (sohadot.com) welcomes serious enquiries about acquiring BISULFID.COM and its developed reference asset. No fixed asking price is published. Please describe your intended use and proposal; the commercial terms, deliverables and transfer scope are subject to agreement.",
    "has_governed_value": false,
    "claim_class": "publisher_scope",
    "status": "owner_confirmed",
-   "basis": "Sohadot (sohadot.com) was expressly identified as the project owner and publisher in the owner conversation; no expert signature is represented."
+   "basis": "Owner direction on 2026-12-13 authorizes commercial acquisition positioning, no advertised price; official Escrow.com process consulted. No transaction initiated. Publisher is Sohadot (sohadot.com)."
   },
   {
    "spec": "INST-HOME-EN",
-   "version": "1.4.0",
-   "section": "Publisher and limits",
-   "text": "The atlas offers terminology and research orientation, not chemical handling, exposure-control, medical, regulatory, procurement or investment instructions. Decisions involving safety or regulated uses require the applicable original documents and qualified professionals.",
+   "version": "1.5.1",
+   "section": "Available for acquisition",
+   "text": "A domain transaction can be completed through Escrow.com, subject to its eligibility, fees and agreed terms. The buyer and seller first agree the terms, the escrow service secures payment, then the domain is transferred and funds are released according to the transaction agreement. No escrow transaction or payment is initiated by this page.",
    "has_governed_value": false,
-   "claim_class": "publisher_scope",
-   "status": "owner_confirmed",
-   "basis": "Sohadot (sohadot.com) was expressly identified as the project owner and publisher in the owner conversation; no expert signature is represented."
+   "claim_class": "escrow_process",
+   "status": "verified",
+   "basis": "Escrow.com official domain process, checked 2026-12-13; no transaction, fee payment, or guarantee asserted."
   },
   {
    "spec": "INST-HOME-DE",
-   "version": "1.3.0",
+   "version": "1.4.1",
    "section": "lead",
-   "text": "Fachbegriffe der Schwefelchemie verstehen: Welche Quelle belegt welche Benennung, welche Aussage ist begrenzt und welche Gleichsetzung wäre voreilig?",
+   "text": "Ein belegter deutscher Fachbegriff. Eine .com-Domain mit acht Buchstaben. Ein Name für neue Konzepte in der Schwefelchemie und Materialforschung.",
    "has_governed_value": false,
    "claim_class": "intro",
    "status": "not_a_factual_claim",
@@ -152,131 +132,111 @@
   },
   {
    "spec": "INST-HOME-DE",
-   "version": "1.3.0",
-   "section": "Ähnliche Wörter sind keine Stoffdefinition",
-   "text": "„Bisulfid“ und „bisulfide“ sehen beinahe gleich aus. Damit ist noch weder eine chemische Gleichbedeutung noch eine normierte Übersetzung bewiesen. Zuerst ist zu klären, ob ein Beleg einen bestimmten Stoff, eine sprachliche Lesart oder eine systematische Benennung beschreibt.",
+   "version": "1.4.1",
+   "section": "Ein Name mit wissenschaftlicher Geschichte",
+   "text": "Bisulfid ist in der deutschen Fachsprache belegt. Langenscheidt führt das Wort im chemischen Übersetzungseintrag für disulfide. Unselds medizinisches Wörterbuch stellt es dem französischen bisulfure gegenüber. Auch eine historische deutsche Ausgabe von William Ramsays Moderne Chemie verwendet den Begriff im Zusammenhang mit Molybdänsulfid.",
    "has_governed_value": false,
-   "claim_class": "terminology_boundary",
+   "claim_class": "documentary_lexical",
    "status": "verified",
-   "basis": "Nennt bewusst keine ungeprüfte chemische Gleichsetzung; entspricht den Grenzen des vorhandenen Terminologie-Objekts."
+   "basis": "Directly verified on 2026-12-13: Langenscheidt chemistry entry, Unseld printed page 45, and Ramsay printed page 186. Source attribution only; no chemical equivalence or normative status inferred."
   },
   {
    "spec": "INST-HOME-DE",
-   "version": "1.3.0",
-   "section": "Ähnliche Wörter sind keine Stoffdefinition",
-   "text": "BISULFID prüft deshalb den Zusammenhang einer Bezeichnung: Welche Sprache, welche Quelle, welche chemische Einheit und welcher Verwendungszweck liegen vor? Ein enger Quellenbefund soll nicht als allgemeine Aussage über die gesamte Fachsprache ausgegeben werden.",
+   "version": "1.4.1",
+   "section": "Ein Name mit wissenschaftlicher Geschichte",
+   "text": "Diese Belege dokumentieren den Sprachgebrauch. Sie begründen weder eine allgemeingültige Stoffdefinition noch einen modernen normierten Vorzugsnamen. Die wissenschaftliche Herkunft bietet einen Ausgangspunkt für eine eigenständige Marke.",
    "has_governed_value": false,
-   "claim_class": "terminology_boundary",
+   "claim_class": "documentary_lexical",
    "status": "verified",
-   "basis": "Nennt bewusst keine ungeprüfte chemische Gleichsetzung; entspricht den Grenzen des vorhandenen Terminologie-Objekts."
+   "basis": "Directly verified on 2026-12-13: Langenscheidt chemistry entry, Unseld printed page 45, and Ramsay printed page 186. Source attribution only; no chemical equivalence or normative status inferred."
   },
   {
    "spec": "INST-HOME-DE",
-   "version": "1.3.0",
-   "section": "Wörterbücher, Datenbanken und Regeln unterscheiden",
-   "text": "Ein Wörterbuch erschließt Wortbedeutungen, eine Stoffdatenbank führt Identifikatoren und mögliche Synonyme zusammen, und die chemische Nomenklatur ordnet definierte Einheiten nach Benennungsregeln. Jede dieser Quellen hat ihre eigene Aufgabe; eine Aussage aus dem einen Bereich wird nicht automatisch durch den anderen gedeckt.",
+   "version": "1.4.1",
+   "section": "Mögliche Anwendungsfelder",
+   "text": "Materialforschung und Nanotechnologie: eine Wissens- oder Forschungsplattform zu Sulfidmaterialien, Schichtmaterialien, Katalyseforschung, Energiespeicherung und Elektronik.",
    "has_governed_value": false,
-   "claim_class": "source_method",
-   "status": "verified",
-   "basis": "Unterscheidung von Wörterbuch, Datenbank und Nomenklatur ohne neue Stoffbehauptungen."
+   "claim_class": "conceptual_use",
+   "status": "not_a_factual_claim",
+   "basis": "Illustrative future application areas; not operating services or performance claims."
   },
   {
    "spec": "INST-HOME-DE",
-   "version": "1.3.0",
-   "section": "Wörterbücher, Datenbanken und Regeln unterscheiden",
-   "text": "Ein Datenbanksynonym ist nicht schon ein normierter Vorzugsname. Wenn ein Stichwort in einem Wörterbuch fehlt, lässt sich daraus nicht ableiten, dass es nie in einem Fachtext verwendet wurde. Eine verlässliche Analyse nennt diese Grenzen ausdrücklich.",
+   "version": "1.4.1",
+   "section": "Mögliche Anwendungsfelder",
+   "text": "Industriechemie und Rohstoffwissen: eine Fachmarke für Schwefelverbindungen, Bergbau, Metallurgie, Spezialchemikalien und verantwortungsvolle industrielle Beschaffung.",
    "has_governed_value": false,
-   "claim_class": "source_method",
-   "status": "verified",
-   "basis": "Unterscheidung von Wörterbuch, Datenbank und Nomenklatur ohne neue Stoffbehauptungen."
+   "claim_class": "conceptual_use",
+   "status": "not_a_factual_claim",
+   "basis": "Illustrative future application areas; not operating services or performance claims."
   },
   {
    "spec": "INST-HOME-DE",
-   "version": "1.3.0",
-   "section": "Was einen Fachbeleg brauchbar macht",
-   "text": "Eine Quellenangabe gewinnt an Wert, wenn die Originalveröffentlichung, die betreffende Textstelle oder der Datensatz, das Abrufdatum und die Reichweite der belegten Aussage erkennbar sind. Die bloße Nennung einer bekannten Institution ersetzt diese Zuordnung nicht.",
+   "version": "1.4.1",
+   "section": "Mögliche Anwendungsfelder",
+   "text": "Biochemie und pharmazeutische Forschung: ein Fachportal für Schwefelchemie, Disulfidbindungen und Molekülstrukturen.",
    "has_governed_value": false,
-   "claim_class": "governed_method",
-   "status": "verified",
-   "basis": "Entspricht der Quellen- und Nachweiskette; unterscheidet Dokumentationskontrolle und unabhängige Begutachtung."
+   "claim_class": "conceptual_use",
+   "status": "not_a_factual_claim",
+   "basis": "Illustrative future application areas; not operating services or performance claims."
   },
   {
    "spec": "INST-HOME-DE",
-   "version": "1.3.0",
-   "section": "Was einen Fachbeleg brauchbar macht",
-   "text": "Auch bei wissenschaftlichen Messungen ist Präzision entscheidend: Unterschiedliche Untersuchungen, Kristallformen oder Messbedingungen dürfen nicht unbemerkt zusammengezogen werden. Eine dokumentarische Überprüfung ist zudem etwas anderes als eine fachliche Begutachtung durch eine unabhängige Person.",
+   "version": "1.4.1",
+   "section": "Mögliche Anwendungsfelder",
+   "text": "Wissenschaftliche Information und KI: mehrsprachige Terminologie, Wissensgraphen, Recherchewerkzeuge, Bildungsangebote oder Fachpublikationen. Diese Konzepte sind mögliche Einsatzfelder, keine bereits angebotenen Dienstleistungen oder Leistungsversprechen.",
    "has_governed_value": false,
-   "claim_class": "governed_method",
-   "status": "verified",
-   "basis": "Entspricht der Quellen- und Nachweiskette; unterscheidet Dokumentationskontrolle und unabhängige Begutachtung."
+   "claim_class": "conceptual_use",
+   "status": "not_a_factual_claim",
+   "basis": "Illustrative future application areas; not operating services or performance claims."
   },
   {
    "spec": "INST-HOME-DE",
-   "version": "1.3.0",
-   "section": "Wissenschaftliche Begriffe brauchen Kontext",
-   "text": "Stoffidentität, Kristallstruktur und Materialeigenschaften bilden unterschiedliche Ebenen einer Referenz. Ein Messwert für eine bestimmte Struktur darf nicht ohne weitere Belege auf eine andere Form übertragen werden. Genau deshalb gehört der Geltungsbereich eines Wertes zur wissenschaftlichen Erklärung.",
+   "version": "1.4.1",
+   "section": "Mehr als eine Webadresse",
+   "text": "Zur Domain gehört ein aufgebautes Referenzprojekt mit englischen und deutschen Inhalten, Terminologiestruktur, Gestaltungssystem und Regeln zur Quellenprüfung. Die bestehende Arbeit bleibt für die Prüfung durch Interessenten erhalten.",
    "has_governed_value": false,
-   "claim_class": "scientific_scope",
+   "claim_class": "asset_scope",
    "status": "verified",
-   "basis": "Beschreibt Materialform und Unsicherheit, ohne den unveröffentlichten MoS2-Entwurf als freigegeben auszugeben."
+   "basis": "Existing public EN/DE pages and repository terminology/design/source framework confirmed; no claims of complete peer review."
   },
   {
    "spec": "INST-HOME-DE",
-   "version": "1.3.0",
-   "section": "Wissenschaftliche Begriffe brauchen Kontext",
-   "text": "BISULFID arbeitet an solchen vertieften Referenzobjekten. Ältere Seiten der Website erfüllen nicht automatisch die heutigen Anforderungen an Quellen und inhaltliche Eigenständigkeit. Unfertige Forschungsentwürfe werden hier nicht als bereits freigegebene Fachartikel dargestellt.",
+   "version": "1.4.1",
+   "section": "Mehr als eine Webadresse",
+   "text": "Das Projekt wird nicht als vollständig unabhängig begutachtete Datenbank oder nachgewiesen rentables Unternehmen angeboten. Der konkrete Umfang und die übertragbaren Rechte werden in einer möglichen Vereinbarung festgelegt.",
    "has_governed_value": false,
-   "claim_class": "scientific_scope",
+   "claim_class": "asset_scope",
    "status": "verified",
-   "basis": "Beschreibt Materialform und Unsicherheit, ohne den unveröffentlichten MoS2-Entwurf als freigegeben auszugeben."
+   "basis": "Existing public EN/DE pages and repository terminology/design/source framework confirmed; no claims of complete peer review."
   },
   {
    "spec": "INST-HOME-DE",
-   "version": "1.3.0",
-   "section": "Deutschsprachige Fragen eigenständig behandeln",
-   "text": "Wer nach einem deutschen Fachbegriff sucht, benötigt häufig mehr als die Übersetzung eines englischen Eintrags. Deutsche Wörterbücher, fachsprachliche Kontexte und Bezeichnungen können eine eigenständige Aufgabe bilden, auch wenn beide Seiten denselben chemischen Themenbereich berühren.",
-   "has_governed_value": false,
-   "claim_class": "language_scope",
-   "status": "verified",
-   "basis": "Ein eigenständiger deutschsprachiger Zugang, nicht automatisch übersetzte chemische Fakten."
-  },
-  {
-   "spec": "INST-HOME-DE",
-   "version": "1.3.0",
-   "section": "Deutschsprachige Fragen eigenständig behandeln",
-   "text": "Die englische Startseite bietet einen Überblick über das Projekt. Diese Seite richtet sich an deutschsprachige Leserinnen und Leser und erläutert die für ihre Fragen wichtigen Belegarten, ohne ein ungeprüftes sprachliches Verhältnis als chemische Tatsache auszugeben.",
-   "has_governed_value": false,
-   "claim_class": "language_scope",
-   "status": "verified",
-   "basis": "Ein eigenständiger deutschsprachiger Zugang, nicht automatisch übersetzte chemische Fakten."
-  },
-  {
-   "spec": "INST-HOME-DE",
-   "version": "1.3.0",
-   "section": "Herausgeber und Grenzen",
-   "text": "BISULFID ist ein Referenzprojekt von Sohadot (sohadot.com). Die Erwähnung von IUPAC, Wörterbüchern, Datenbanken und Fachverlagen dient der Quellenzuordnung, nicht der Behauptung einer Förderung oder institutionellen Verbindung. Eine unabhängige wissenschaftliche Begutachtung wird nur genannt, wenn sie tatsächlich vorliegt.",
+   "version": "1.4.1",
+   "section": "Zum Erwerb verfügbar",
+   "text": "Sohadot (sohadot.com) nimmt ernsthafte Anfragen zum Erwerb von BISULFID.COM und des bestehenden Referenzprojekts entgegen. Ein Festpreis ist nicht veröffentlicht. Kaufpreis, Umfang und Rechte werden zwischen den Parteien vereinbart.",
    "has_governed_value": false,
    "claim_class": "publisher_scope",
    "status": "owner_confirmed",
-   "basis": "Sohadot (sohadot.com) wurde vom Projekteigentümer ausdrücklich als Inhaber benannt; keine erfundene Begutachtung."
+   "basis": "Owner direction on 2026-12-13 authorizes commercial acquisition positioning, no advertised price; official Escrow.com process consulted. No transaction initiated. Publisher is Sohadot (sohadot.com)."
   },
   {
    "spec": "INST-HOME-DE",
-   "version": "1.3.0",
-   "section": "Herausgeber und Grenzen",
-   "text": "Das Projekt dient der fachsprachlichen und wissenschaftlichen Orientierung. Es ersetzt weder Sicherheitsdatenblätter noch medizinische, rechtliche oder industrielle Beratung. Für gefährdungsrelevante Entscheidungen sind die einschlägigen Originalunterlagen und qualifizierte Fachleute maßgeblich.",
+   "version": "1.4.1",
+   "section": "Zum Erwerb verfügbar",
+   "text": "Für den Domaintransfer kommt Escrow.com infrage, vorbehaltlich der dortigen Voraussetzungen, Gebühren und vereinbarten Konditionen. Nach Einigung sichert der Dienst die Zahlung, bevor die Domain übertragen und das Geld gemäß den Vertragsbedingungen freigegeben wird. Über diese Seite wird keine Transaktion oder Zahlung ausgelöst.",
    "has_governed_value": false,
-   "claim_class": "publisher_scope",
-   "status": "owner_confirmed",
-   "basis": "Sohadot (sohadot.com) wurde vom Projekteigentümer ausdrücklich als Inhaber benannt; keine erfundene Begutachtung."
+   "claim_class": "escrow_process",
+   "status": "verified",
+   "basis": "Escrow.com official domain process, checked 2026-12-13; no transaction, fee payment, or guarantee asserted."
   }
  ],
  "summary": {
-  "items": 26,
-  "verified": 20,
+  "items": 22,
+  "verified": 10,
   "owner_confirmation_required": 0,
-  "owner_confirmed": 4,
-  "not_a_factual_claim": 2,
+  "owner_confirmed": 2,
+  "not_a_factual_claim": 10,
   "unclassified": 0
  }
 }

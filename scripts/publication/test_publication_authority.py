@@ -462,11 +462,20 @@ class PreviewTests(unittest.TestCase):
         self.assertEqual(len(d["certifications"]), 2)
         self.assertTrue(all(c["status"] == "certified"
                             and c["certified_by"] == "Sohadot (sohadot.com)"
-                            and c["certified_on"] == "2026-10-31"
+                            and c["certified_on"] == "2026-12-13"
                             and c.get("certification_kind") == "organizational_publisher_editorial_approval"
                             for c in d["certifications"]))
         self.assertFalse(any("independent human" in c.get("certification_kind", "").lower()
                              for c in d["certifications"]))
+        self.assertEqual({c["certification_id"] for c in d["certifications"]},
+                         {"R11-HOME-EN-002", "R11-HOME-DE-002"})
+        self.assertEqual({c["certification_id"] for c in d["historical_certifications"]},
+                         {"R11-HOME-EN-001", "R11-HOME-DE-001"})
+        self.assertTrue(all(c["certified_on"] == "2026-10-31" for c in d["historical_certifications"]))
+        for c in d["certifications"]:
+            with open(os.path.join(ROOT, c["release_candidate"]["spec"]), encoding="utf-8") as f:
+                self.assertEqual(c["release_candidate"]["spec_version"], json.load(f)["version"])
+
 
 
     def test_homepage_claims_no_credentials(self):
@@ -488,6 +497,84 @@ class PreviewTests(unittest.TestCase):
             m = json.load(open(os.path.join(ROOT, "main", "data", "release", "staged", slug, "release.json")))
             self.assertEqual(m["publication_dependencies"], [], "institutional gateways must not depend on unpublished science")
 
+
+    def test_concept_acquisition_homepages_only_allow_reviewed_outbound_links(self):
+        import render_institutional_preview as ri
+        for lang, slug in (("EN", "home"), ("DE", "de")):
+            with open(os.path.join(ri.SPEC_DIR, f"INST-HOME-{lang}.json"), encoding="utf-8") as f:
+                spec = json.load(f)
+            self.assertEqual(spec["presentation"], "acquisition_landing")
+            self.assertEqual(spec["primary_action"]["path"], "mailto:agent@sohadot.com")
+            self.assertTrue(ri.permitted_link(spec, spec["primary_action"]["path"]))
+            self.assertTrue(ri.permitted_link(spec, "https://de.langenscheidt.com/englisch-deutsch/disulfide"))
+            for bad in ("javascript:alert(1)", "//example.invalid", "https://www.escrow.com/unreviewed",
+                        "https://example.invalid", "mailto:unknown@example.invalid"):
+                self.assertFalse(ri.permitted_link(spec, bad))
+            self.assertFalse(ri.permitted_link(dict(spec, presentation="other"), spec["primary_action"]["path"]))
+            self.assertFalse(ri.permitted_link(dict(spec, spec_id="OTHER"), spec["primary_action"]["path"]))
+            with open(os.path.join(ROOT, "main", "data", "release", "staged", slug, "index.html"), encoding="utf-8") as f:
+                page = f.read()
+            self.assertIn('href="https://www.escrow.com/domains/how-it-works"', page)
+            self.assertIn('href="https://de.langenscheidt.com/englisch-deutsch/disulfide"', page)
+            self.assertIn('href="mailto:agent@sohadot.com"', page)
+            self.assertIn('href="/acquire/"', page)
+            self.assertIn('href="/assets/bisulfid-design-system/acquisition-landing.css"', page)
+            self.assertNotIn("<form", page.lower())
+
+    def test_acquisition_share_card_is_local_exact_and_large_format(self):
+        import hashlib
+        import struct
+        from html.parser import HTMLParser
+
+        class MetaParser(HTMLParser):
+            def __init__(self):
+                super().__init__()
+                self.meta = {}
+            def handle_starttag(self, tag, attrs):
+                if tag == "meta":
+                    d = dict(attrs)
+                    key = d.get("property") or d.get("name")
+                    if key and key.startswith(("og:", "twitter:")):
+                        if key in self.meta:
+                            raise AssertionError(f"duplicate social metadata {key}")
+                        self.meta[key] = d.get("content")
+
+        image_path = "/assets/bisulfid-design-system/bisulfid-acquisition-social-2026-12.jpg"
+        with open(os.path.join(ROOT, "site", "public", image_path.lstrip("/")), "rb") as f:
+            data = f.read()
+        self.assertEqual(hashlib.sha256(data).hexdigest(),
+                         "d521f19e5b875a10aec540c87aca5d212720c3de39d8e4eb1fa4c7e33fbef081")
+        self.assertTrue(data.startswith(b"\xff\xd8"))
+        # Read the first JPEG start-of-frame segment (baseline or progressive).
+        pos = 2
+        dimensions = None
+        while pos + 4 < len(data):
+            self.assertEqual(data[pos], 0xff)
+            marker = data[pos + 1]
+            length = struct.unpack(">H", data[pos + 2:pos + 4])[0]
+            if marker in (0xc0, 0xc1, 0xc2):
+                height, width = struct.unpack(">HH", data[pos + 5:pos + 9])
+                dimensions = (width, height)
+                break
+            self.assertGreaterEqual(length, 2)
+            pos += length + 2
+        self.assertEqual(dimensions, (1200, 630))
+        self.assertLess(len(data), 500_000)
+        for slug, canonical, locale in (("home", "https://bisulfid.com/", "en_US"),
+                                         ("de", "https://bisulfid.com/de/", "de_DE")):
+            p = MetaParser()
+            with open(os.path.join(ROOT, "main", "data", "release", "staged", slug, "index.html"), encoding="utf-8") as f:
+                p.feed(f.read())
+            self.assertEqual(p.meta["og:url"], canonical)
+            self.assertEqual(p.meta["og:locale"], locale)
+            self.assertEqual(p.meta["og:image"], "https://bisulfid.com" + image_path)
+            self.assertEqual(p.meta["og:image:secure_url"], p.meta["og:image"])
+            self.assertEqual(p.meta["og:image:type"], "image/jpeg")
+            self.assertEqual((p.meta["og:image:width"], p.meta["og:image:height"]), ("1200", "630"))
+            self.assertEqual(p.meta["twitter:card"], "summary_large_image")
+            self.assertEqual(p.meta["twitter:image"], p.meta["og:image"])
+            self.assertTrue(p.meta["og:image:alt"])
+            self.assertEqual(p.meta["twitter:image:alt"], p.meta["og:image:alt"])
 
     def test_homepage_claim_audit_is_complete(self):
         a = json.load(open(os.path.join(ROOT, "main", "data", "release", "HOMEPAGE_CLAIM_AUDIT.json")))

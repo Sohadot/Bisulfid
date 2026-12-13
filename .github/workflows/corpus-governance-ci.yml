@@ -61,6 +61,20 @@ jobs:
       - name: "Publication authority — resolver, renderer, sitemap and surface proofs"
         run: python scripts/publication/test_publication_authority.py
 
+      - name: "Homepage release preflight — exact public surface, page count and publication authority"
+        run: |
+          if [ -n "${GITHUB_BASE_REF:-}" ]; then
+            changed="$(git diff --name-only "origin/${GITHUB_BASE_REF}" HEAD)"
+            if ! printf '%s\n' "$changed" | grep -Eq '^site/public/(index\.html|de/index\.html)$'; then
+              echo "Homepage unchanged; release preflight not applicable."
+              exit 0
+            fi
+          fi
+          foundation_count="$(find site/public -path 'site/public/_integration_sample' -prune -o -path 'site/public/_visual_proof_sample' -prune -o -name 'index.html' -print | wc -l | tr -d ' ')"
+          echo "Public foundation pages: ${foundation_count}"
+          test "${foundation_count}" -eq 14041
+          python scripts/publication/validate_publication_authority.py --surface site/public
+
       - name: "Release-01 — route realization, consolidation obligations, human release gates"
         run: |
           python scripts/governance_scaffolding/route_realization_tests.py

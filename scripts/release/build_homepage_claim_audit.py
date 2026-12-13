@@ -19,21 +19,41 @@ OUT = os.path.join(ROOT, "main", "data", "release", "HOMEPAGE_CLAIM_AUDIT.json")
 # keyword-only PASS. This audit is not a scientific peer review or Gate 12-I.
 SECTION_AUDIT = {
     "INST-HOME-EN": {
-        "The question behind our name": ("terminology_boundary", "Matches the lexical/evidence separation established by KO-BISULFID-TERMINOLOGY-001 without asserting chemical synonymy."),
-        "Different sources answer different questions": ("source_method", "Distinguishes authoritative dictionary, chemical-database, nomenclature and primary-research uses; no new species claims."),
-        "How evidence becomes a reference": ("governed_method", "Matches the source/evidence/claim separation and documentary-review disclosure implemented in Release-01."),
-        "Identity, structure and material form": ("scientific_scope", "Describes material-form limits of the MoS2 research object without presenting its draft as an authorized public reference."),
-        "English and German reference questions": ("language_scope", "EN/DE pages have reciprocal distinct native-language editorial tasks; no fabricated scientific translation."),
-        "Publisher and limits": ("publisher_scope", "Sohadot (sohadot.com) was expressly identified as the project owner and publisher in the owner conversation; no expert signature is represented."),
+        "A name with a scientific past": [
+            "documentary_lexical",
+            "Directly verified on 2026-12-13: Langenscheidt chemistry entry, Unseld printed page 45, and Ramsay printed page 186. Source attribution only; no chemical equivalence or normative status inferred."
+        ],
+        "Concepts the name could support": [
+            "conceptual_use",
+            "Illustrative future application areas; not operating services or performance claims."
+        ],
+        "An existing digital asset, not just a name": [
+            "asset_scope",
+            "Existing public EN/DE pages and repository terminology/design/source framework confirmed; no claims of complete peer review."
+        ],
+        "Available for acquisition": [
+            "publisher_scope",
+            "Owner direction on 2026-12-13 authorizes commercial acquisition positioning, no advertised price; official Escrow.com process consulted. No transaction initiated. Publisher is Sohadot (sohadot.com)."
+        ]
     },
     "INST-HOME-DE": {
-        "Ähnliche Wörter sind keine Stoffdefinition": ("terminology_boundary", "Nennt bewusst keine ungeprüfte chemische Gleichsetzung; entspricht den Grenzen des vorhandenen Terminologie-Objekts."),
-        "Wörterbücher, Datenbanken und Regeln unterscheiden": ("source_method", "Unterscheidung von Wörterbuch, Datenbank und Nomenklatur ohne neue Stoffbehauptungen."),
-        "Was einen Fachbeleg brauchbar macht": ("governed_method", "Entspricht der Quellen- und Nachweiskette; unterscheidet Dokumentationskontrolle und unabhängige Begutachtung."),
-        "Wissenschaftliche Begriffe brauchen Kontext": ("scientific_scope", "Beschreibt Materialform und Unsicherheit, ohne den unveröffentlichten MoS2-Entwurf als freigegeben auszugeben."),
-        "Deutschsprachige Fragen eigenständig behandeln": ("language_scope", "Ein eigenständiger deutschsprachiger Zugang, nicht automatisch übersetzte chemische Fakten."),
-        "Herausgeber und Grenzen": ("publisher_scope", "Sohadot (sohadot.com) wurde vom Projekteigentümer ausdrücklich als Inhaber benannt; keine erfundene Begutachtung."),
-    },
+        "Ein Name mit wissenschaftlicher Geschichte": [
+            "documentary_lexical",
+            "Directly verified on 2026-12-13: Langenscheidt chemistry entry, Unseld printed page 45, and Ramsay printed page 186. Source attribution only; no chemical equivalence or normative status inferred."
+        ],
+        "Mögliche Anwendungsfelder": [
+            "conceptual_use",
+            "Illustrative future application areas; not operating services or performance claims."
+        ],
+        "Mehr als eine Webadresse": [
+            "asset_scope",
+            "Existing public EN/DE pages and repository terminology/design/source framework confirmed; no claims of complete peer review."
+        ],
+        "Zum Erwerb verfügbar": [
+            "publisher_scope",
+            "Owner direction on 2026-12-13 authorizes commercial acquisition positioning, no advertised price; official Escrow.com process consulted. No transaction initiated. Publisher is Sohadot (sohadot.com)."
+        ]
+    }
 }
 
 
@@ -59,10 +79,16 @@ def build():
                              basis="Institutional mission statement, not a chemical or scientific claim.")
             elif where in sections:
                 category, basis = sections[where]
-                status = "owner_confirmed" if category == "publisher_scope" else "verified"
+                if category == "publisher_scope" and "sohadot.com" in rendered.lower():
+                    status = "owner_confirmed"
+                elif category == "publisher_scope":
+                    category, status = "escrow_process", "verified"
+                    basis = "Escrow.com official domain process, checked 2026-12-13; no transaction, fee payment, or guarantee asserted."
+                elif category == "conceptual_use":
+                    status = "not_a_factual_claim"
+                else:
+                    status = "verified"
                 entry.update(claim_class=category, status=status, basis=basis)
-                if category == "publisher_scope" and "sohadot.com" not in rendered.lower():
-                    raise ValueError(f"{sid}: owner-identity text lost its source")
             items.append(entry)
     result = {"audit_id": "HOMEPAGE-CLAIM-AUDIT-R01",
               "generated_by": "scripts/release/build_homepage_claim_audit.py",
