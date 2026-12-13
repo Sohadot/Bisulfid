@@ -489,6 +489,29 @@ class PreviewTests(unittest.TestCase):
             self.assertEqual(m["publication_dependencies"], [], "institutional gateways must not depend on unpublished science")
 
 
+    def test_concept_acquisition_homepages_only_allow_reviewed_outbound_links(self):
+        import render_institutional_preview as ri
+        for lang, slug in (("EN", "home"), ("DE", "de")):
+            with open(os.path.join(ri.SPEC_DIR, f"INST-HOME-{lang}.json"), encoding="utf-8") as f:
+                spec = json.load(f)
+            self.assertEqual(spec["presentation"], "acquisition_landing")
+            self.assertEqual(spec["primary_action"]["path"], "mailto:agent@sohadot.com")
+            self.assertTrue(ri.permitted_link(spec, spec["primary_action"]["path"]))
+            self.assertTrue(ri.permitted_link(spec, "https://de.langenscheidt.com/englisch-deutsch/disulfide"))
+            for bad in ("javascript:alert(1)", "//example.invalid", "https://www.escrow.com/unreviewed",
+                        "https://example.invalid", "mailto:unknown@example.invalid"):
+                self.assertFalse(ri.permitted_link(spec, bad))
+            self.assertFalse(ri.permitted_link(dict(spec, presentation="other"), spec["primary_action"]["path"]))
+            self.assertFalse(ri.permitted_link(dict(spec, spec_id="OTHER"), spec["primary_action"]["path"]))
+            with open(os.path.join(ROOT, "main", "data", "release", "staged", slug, "index.html"), encoding="utf-8") as f:
+                page = f.read()
+            self.assertIn('href="https://www.escrow.com/domains/how-it-works"', page)
+            self.assertIn('href="https://de.langenscheidt.com/englisch-deutsch/disulfide"', page)
+            self.assertIn('href="mailto:agent@sohadot.com"', page)
+            self.assertIn('href="/acquire/"', page)
+            self.assertIn('href="/assets/bisulfid-design-system/acquisition-landing.css"', page)
+            self.assertNotIn("<form", page.lower())
+
     def test_homepage_claim_audit_is_complete(self):
         a = json.load(open(os.path.join(ROOT, "main", "data", "release", "HOMEPAGE_CLAIM_AUDIT.json")))
         self.assertEqual(a["summary"]["unclassified"], 0)

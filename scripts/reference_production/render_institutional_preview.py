@@ -3,7 +3,7 @@
 
 Renders main/data/reference_production/render_specs/INST-*.json into
 main/data/reference_production/previews/<route path>/index.html (outside site/public; robots noindex).
-Institutional pages assert no chemistry/terminology facts; numbers about the site's own governed
+Institutional pages assert no new chemical definitions or performance claims. The acquisition gateway may link documented lexical sources without inferring chemical identity. Numbers about the site's own governed
 content come from {{GOV:key}} placeholders computed here from the registries, never typed in. Every
 link must resolve to a public page or to a reference preview. --check verifies the output is current.
 """
@@ -27,6 +27,25 @@ class RenderError(Exception):
 
 
 SPEC_DIR = os.path.join(DATA, "reference_production", "render_specs")
+
+# Narrow, owner-directed acquisition gateway destinations. No arbitrary outbound URL
+# or executable link schemes are admitted, and no external resources are loaded on view.
+ACQUISITION_LINKS = {
+    "https://de.langenscheidt.com/englisch-deutsch/disulfide",
+    "https://api.pageplace.de/preview/DT0400.9783804750913_A43237385/preview-9783804750913_A43237385.pdf#page=60",
+    "https://repozytorium.biblos.pk.edu.pl/redo/resources/39354/file/scans/DEFAULT/OCR_rezultaty/100000297599_A_v1_200dpi_q60.pdf#page=196",
+    "https://www.escrow.com/domains/how-it-works",
+    "mailto:agent@sohadot.com",
+}
+
+
+def permitted_link(spec, path):
+    if path.startswith("/") and not path.startswith("//"):
+        return link_ok(path)
+    return (spec.get("presentation") == "acquisition_landing"
+            and spec.get("spec_id") in ("INST-HOME-EN", "INST-HOME-DE")
+            and path in ACQUISITION_LINKS)
+
 
 
 def gov_values():
@@ -87,7 +106,7 @@ def build(spec, release=False):
     secs = []
     for s in spec["sections"]:
         for l in s["links"]:
-            if not link_ok(l["path"]):
+            if not permitted_link(spec, l["path"]):
                 raise RenderError(f"link {l['path']} does not resolve")
         paras = "".join(f"<p>{e(resolve(p, gov))}</p>" for p in s["paragraphs"])
         links = ("<ul class=\"home-links\">" + "".join(f"<li><a href=\"{e(l['path'])}\">{e(l['label'])}</a></li>" for l in s["links"]) + "</ul>") if s["links"] else ""
@@ -98,7 +117,7 @@ def build(spec, release=False):
     nav = "".join(f"<li><a href=\"{e(n['path'])}\"{' class=\"site-nav-brand\"' if i == 0 else ''}>{e(n['label'])}</a></li>"
                   for i, n in enumerate(spec["nav"]))
     for n in spec["nav"]:
-        if not link_ok(n["path"]):
+        if not permitted_link(spec, n["path"]):
             raise RenderError(f"nav link {n['path']} does not resolve")
     hl = "".join(f"\n  <link rel=\"alternate\" hreflang=\"{e(lang)}\" href=\"{SITE}{e(p)}\">" for lang, p in alternates(spec))
     robots, canonical, mode, deps = "noindex, nofollow", f"{SITE}{path}", "preview", []
@@ -109,18 +128,31 @@ def build(spec, release=False):
         auth = pa.Authority()
         robots, canonical = auth.render_directives(path)
         mode = "release"
-        for l in [x for sec in spec["sections"] for x in sec["links"]] + spec["nav"]:
+        for l in [x for sec in spec["sections"] for x in sec["links"]] + spec["nav"] + [spec[k] for k in ("primary_action", "secondary_action") if k in spec]:
+            if not l["path"].startswith("/"):
+                continue
             cc, basis = auth.contract_c(l["path"])
             if cc and cc != ("public_indexable", "index_approved") and l["path"] not in deps:
                 deps.append(l["path"])
         f = spec["footer"]
         fnav = "".join(f"<a href=\"{e(x['path'])}\">{e(x['label'])}</a>" for x in f["nav"])
         for x in f["nav"]:
-            if not link_ok(x["path"]):
+            if not permitted_link(spec, x["path"]):
                 raise RenderError(f"footer link {x['path']} does not resolve")
         footer = (f"<footer class=\"site-footer\" role=\"contentinfo\"><div class=\"site-footer__inner\">"
                   f"<nav class=\"footer-nav\" aria-label=\"{e(spec.get('nav_label', 'Site navigation'))} (footer)\">{fnav}</nav>"
                   f"<p class=\"footer-identity\">{e(f['identity'])}</p><p class=\"footer-copyright\">&copy; 2026 bisulfid.com</p></div></footer>")
+    acquisition_style, acquisition_class, actions = "", "", ""
+    if spec.get("presentation") == "acquisition_landing":
+        acquisition_style = '\n  <link rel="stylesheet" href="/assets/bisulfid-design-system/acquisition-landing.css">'
+        acquisition_class = " acquisition-landing"
+        action_links = []
+        for key, cls in (("primary_action", "acquisition-primary"), ("secondary_action", "acquisition-secondary")):
+            action = spec[key]
+            if not permitted_link(spec, action["path"]):
+                raise RenderError(f"acquisition action {action['path']} not permitted")
+            action_links.append(f'<a class="{cls}" href="{e(action["path"])}">{e(action["label"])}</a>')
+        actions = '<div class="acquisition-actions">' + "".join(action_links) + "</div>"
     page = f"""<!DOCTYPE html>
 <html lang="{e(spec['language'])}" dir="ltr">
 <head>
@@ -130,7 +162,7 @@ def build(spec, release=False):
   <meta name="description" content="{e(seo['description'])}">
   <meta name="robots" content="{e(robots)}">
   <link rel="canonical" href="{e(canonical)}">{hl}
-  <link rel="stylesheet" href="/assets/bisulfid-design-system/bisulfid-frame.css">
+  <link rel="stylesheet" href="/assets/bisulfid-design-system/bisulfid-frame.css">{acquisition_style}
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body class="bs-control-room bisulfid-atlas" data-institutional-{mode}="{e(spec['spec_id'])}@{e(spec['version'])}">
@@ -139,8 +171,8 @@ def build(spec, release=False):
       <nav aria-label="{e(spec.get('nav_label', 'Site navigation'))}"><ul class="site-nav-list">{nav}</ul></nav>
     </header>
     <main id="main-content" role="main">
-      <article class="home public-page" lang="{e(spec['language'])}">
-        <header class="home__hero"><h1>{e(spec['h1'])}</h1><p class="page-intro">{e(spec['lead'])}</p></header>
+      <article class="home public-page{acquisition_class}" lang="{e(spec['language'])}">
+        <header class="home__hero"><h1>{e(spec['h1'])}</h1><p class="page-intro">{e(spec['lead'])}</p>{actions}</header>
 {chr(10).join(secs)}
       </article>
     </main>

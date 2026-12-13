@@ -5659,3 +5659,18 @@ Next production action: owner decision on `URL-DEC-R03-ACQUIRE-001`, then on `AM
 
 **Doctrine references:** GitHub source-of-truth governance; Sprint 6N-D `main/data/SOVEREIGN_VISUAL_INTERFACE_NEXT_ACTIONS.md`; existing independent release, claim, and publication gates.  
 **Files affected:** `site/public/_visual_proof_sample/visual_proof_manifest.json`, `DECISION_LOG.md`.
+
+
+---
+
+### 2026-12-13 — BISULFID-CONCEPT-ACQUISITION-001: commercial repositioning (owner direction; release candidate only)
+
+**Decision authority:** Sohadot project owner, explicit project conversation on 2026-12-13. Owner confirmed replacing the homepage with a conceptual acquisition landing page, preserving the developed corpus and existing URLs, with no fixed advertised price or additional expenditure. The owner specifically requested emphasis on the actual German scientific wording, potential application fields, and the possibility of sale via escrow.
+
+**Decision:** Pause ongoing scientific expansion; reposition the two localized homepages as one commercial acquisition gateway. The English/German versions are paired to preserve reciprocal hreflang. Preserve all other public page files, existing route identities, archive, source/claim registers, the acquisition terms and publication controls. No blanket indexation change, mass regeneration, removal, price calibration, transaction, transfer, fee or deployment.
+
+**Documentary evidence directly consulted on 2026-12-13:** Langenscheidt chemistry translation entry (https://de.langenscheidt.com/englisch-deutsch/disulfide), Unseld medical dictionary printed p. 45 (https://api.pageplace.de/preview/DT0400.9783804750913_A43237385/preview-9783804750913_A43237385.pdf#page=60), German edition of William Ramsay's *Moderne Chemie*, printed p. 186 (https://repozytorium.biblos.pk.edu.pl/redo/resources/39354/file/scans/DEFAULT/OCR_rezultaty/100000297599_A_v1_200dpi_q60.pdf#page=196). These substantiate recorded German technical usage, not a universally standardized modern chemical identity. Escrow.com's official domain transaction process (https://www.escrow.com/domains/how-it-works) supports the optional transfer mechanism subject to agreed fees, terms and eligibility.
+
+**Release boundary:** This work is a draft implementation of the commercial direction, not certification of the exact final homepage wording or fresh Gate 12-I PASS. The 2026-10-31 R11 certifications are prior-homepage records and must not be repurposed as approval of this candidate. Independent review of the exact head, fresh R11 treatment of source-attributed documentary navigation (no new chemical definition), full public-surface validation and separate deployment authorization are required before release. No prior certifications are modified in this draft. No owner or independent scientist signature is fabricated.
+
+**Files affected:** EN/DE homepage render specs, generated previews/staged candidates and two homepage files, acquisition-only stylesheet, narrow external-link allowlist, homepage claim audit and regression tests. The prior public corpus stays in place; no effect on the MoS2 scientific draft PR.

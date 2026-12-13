@@ -1,26 +1,30 @@
 {
   "spec_id": "INST-HOME-DE",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "status": "preview",
   "page_class": "institutional",
   "institutional_function": "gateway_home",
   "route_id": "de_home",
   "path": "/de/",
   "language": "de",
-  "purpose": "Eigenständiger deutschsprachiger Zugang zur quellengebundenen Terminologie der Schwefelchemie, herausgegeben von Sohadot (sohadot.com). Keine Verknüpfung mit nicht veröffentlichten Fachreferenzen.",
+  "purpose": "Deutschsprachiger konzeptioneller Zugang zur Übernahme des bestehenden Referenzprojekts; dokumentierte Wortbelege, keine neue Stoffdefinition oder Leistungsbehauptung.",
   "nav_label": "Seitennavigation",
   "nav": [
     {
       "path": "/de/",
-      "label": "BISULFID"
+      "label": "BISULFID.COM"
+    },
+    {
+      "path": "/acquire/",
+      "label": "Erwerb"
     },
     {
       "path": "/sources/",
-      "label": "Quellen (Englisch)"
+      "label": "Quellen"
     },
     {
       "path": "/methodology/",
-      "label": "Methodik (Englisch)"
+      "label": "Methodik"
     },
     {
       "path": "/de/glossary/",
@@ -37,24 +41,23 @@
     "x-default": "/"
   },
   "seo": {
-    "title": "BISULFID — Schwefelchemie: Begriffe, Quellen, Belege",
-    "description": "BISULFID erklärt, wie Fachbegriffe der Schwefelchemie durch Wörterbücher, Stoffdatenbanken und Nomenklatur quellenkritisch eingeordnet werden.",
+    "title": "BISULFID.COM — Wissenschaftliche Domain und Referenzprojekt zum Erwerb",
+    "description": "Bisulfid.com verbindet belegte deutsche Fachsprache der Chemie mit einem entwickelten digitalen Referenzprojekt. Erwerbsanfragen und mögliche Abwicklung über Escrow.com.",
     "search_intents": [
       {
-        "query_class": "navigational / brand (DE)",
+        "query_class": "Navigation / Erwerb",
         "examples": [
-          "bisulfid",
-          "bisulfid.com"
+          "Bisulfid.com",
+          "Bisulfid Domain erwerben"
         ],
-        "intent": "die Website erreichen und verstehen, was sie ist"
+        "intent": "Konzept und Erwerbsmöglichkeiten kennenlernen"
       },
       {
-        "query_class": "routing (DE)",
+        "query_class": "Belegsuche",
         "examples": [
-          "Bisulfid Bedeutung",
-          "Bisulfid oder Bisulfide"
+          "Bisulfid Fachbegriff"
         ],
-        "intent": "bedient durch die Terminologie-Referenz; die Startseite verweist dorthin"
+        "intent": "Dokumentierte deutsche Fachsprache nachvollziehen"
       }
     ],
     "json_ld": {
@@ -65,79 +68,83 @@
     },
     "hreflang": "reciprocal with INST-HOME-EN"
   },
-  "h1": "BISULFID",
-  "lead": "Fachbegriffe der Schwefelchemie verstehen: Welche Quelle belegt welche Benennung, welche Aussage ist begrenzt und welche Gleichsetzung wäre voreilig?",
+  "h1": "BISULFID.COM",
+  "lead": "Ein belegter deutscher Fachbegriff. Eine .com-Domain mit acht Buchstaben. Ein Name für neue Konzepte in der Schwefelchemie und Materialforschung.",
   "sections": [
     {
-      "heading": "Ähnliche Wörter sind keine Stoffdefinition",
+      "heading": "Ein Name mit wissenschaftlicher Geschichte",
       "paragraphs": [
-        "„Bisulfid“ und „bisulfide“ sehen beinahe gleich aus. Damit ist noch weder eine chemische Gleichbedeutung noch eine normierte Übersetzung bewiesen. Zuerst ist zu klären, ob ein Beleg einen bestimmten Stoff, eine sprachliche Lesart oder eine systematische Benennung beschreibt.",
-        "BISULFID prüft deshalb den Zusammenhang einer Bezeichnung: Welche Sprache, welche Quelle, welche chemische Einheit und welcher Verwendungszweck liegen vor? Ein enger Quellenbefund soll nicht als allgemeine Aussage über die gesamte Fachsprache ausgegeben werden."
+        "Bisulfid ist in der deutschen Fachsprache belegt. Langenscheidt führt das Wort im chemischen Übersetzungseintrag für disulfide. Unselds medizinisches Wörterbuch stellt es dem französischen bisulfure gegenüber. Auch eine historische deutsche Ausgabe von William Ramsays Moderne Chemie verwendet den Begriff im Zusammenhang mit Molybdänsulfid.",
+        "Diese Belege dokumentieren den Sprachgebrauch. Sie begründen weder eine allgemeingültige Stoffdefinition noch einen modernen normierten Vorzugsnamen. Die wissenschaftliche Herkunft bietet einen Ausgangspunkt für eine eigenständige Marke."
       ],
       "links": [
         {
-          "path": "/sources/",
-          "label": "Quellen und ihre Grenzen (Englisch)"
+          "path": "https://de.langenscheidt.com/englisch-deutsch/disulfide",
+          "label": "Langenscheidt — Wörterbucheintrag Chemie"
+        },
+        {
+          "path": "https://api.pageplace.de/preview/DT0400.9783804750913_A43237385/preview-9783804750913_A43237385.pdf#page=60",
+          "label": "Unseld — Medizinisches Wörterbuch, Druckseite 45"
+        },
+        {
+          "path": "https://repozytorium.biblos.pk.edu.pl/redo/resources/39354/file/scans/DEFAULT/OCR_rezultaty/100000297599_A_v1_200dpi_q60.pdf#page=196",
+          "label": "Ramsay — Moderne Chemie, Druckseite 186"
         }
       ]
     },
     {
-      "heading": "Wörterbücher, Datenbanken und Regeln unterscheiden",
+      "heading": "Mögliche Anwendungsfelder",
       "paragraphs": [
-        "Ein Wörterbuch erschließt Wortbedeutungen, eine Stoffdatenbank führt Identifikatoren und mögliche Synonyme zusammen, und die chemische Nomenklatur ordnet definierte Einheiten nach Benennungsregeln. Jede dieser Quellen hat ihre eigene Aufgabe; eine Aussage aus dem einen Bereich wird nicht automatisch durch den anderen gedeckt.",
-        "Ein Datenbanksynonym ist nicht schon ein normierter Vorzugsname. Wenn ein Stichwort in einem Wörterbuch fehlt, lässt sich daraus nicht ableiten, dass es nie in einem Fachtext verwendet wurde. Eine verlässliche Analyse nennt diese Grenzen ausdrücklich."
-      ],
-      "links": [
-        {
-          "path": "/methodology/",
-          "label": "Methodik der Quellenprüfung (Englisch)"
-        }
-      ]
-    },
-    {
-      "heading": "Was einen Fachbeleg brauchbar macht",
-      "paragraphs": [
-        "Eine Quellenangabe gewinnt an Wert, wenn die Originalveröffentlichung, die betreffende Textstelle oder der Datensatz, das Abrufdatum und die Reichweite der belegten Aussage erkennbar sind. Die bloße Nennung einer bekannten Institution ersetzt diese Zuordnung nicht.",
-        "Auch bei wissenschaftlichen Messungen ist Präzision entscheidend: Unterschiedliche Untersuchungen, Kristallformen oder Messbedingungen dürfen nicht unbemerkt zusammengezogen werden. Eine dokumentarische Überprüfung ist zudem etwas anderes als eine fachliche Begutachtung durch eine unabhängige Person."
-      ],
-      "links": [
-        {
-          "path": "/sources/",
-          "label": "Nachvollziehbare Quellen (Englisch)"
-        }
-      ]
-    },
-    {
-      "heading": "Wissenschaftliche Begriffe brauchen Kontext",
-      "paragraphs": [
-        "Stoffidentität, Kristallstruktur und Materialeigenschaften bilden unterschiedliche Ebenen einer Referenz. Ein Messwert für eine bestimmte Struktur darf nicht ohne weitere Belege auf eine andere Form übertragen werden. Genau deshalb gehört der Geltungsbereich eines Wertes zur wissenschaftlichen Erklärung.",
-        "BISULFID arbeitet an solchen vertieften Referenzobjekten. Ältere Seiten der Website erfüllen nicht automatisch die heutigen Anforderungen an Quellen und inhaltliche Eigenständigkeit. Unfertige Forschungsentwürfe werden hier nicht als bereits freigegebene Fachartikel dargestellt."
+        "Materialforschung und Nanotechnologie: eine Wissens- oder Forschungsplattform zu Sulfidmaterialien, Schichtmaterialien, Katalyseforschung, Energiespeicherung und Elektronik.",
+        "Industriechemie und Rohstoffwissen: eine Fachmarke für Schwefelverbindungen, Bergbau, Metallurgie, Spezialchemikalien und verantwortungsvolle industrielle Beschaffung.",
+        "Biochemie und pharmazeutische Forschung: ein Fachportal für Schwefelchemie, Disulfidbindungen und Molekülstrukturen.",
+        "Wissenschaftliche Information und KI: mehrsprachige Terminologie, Wissensgraphen, Recherchewerkzeuge, Bildungsangebote oder Fachpublikationen. Diese Konzepte sind mögliche Einsatzfelder, keine bereits angebotenen Dienstleistungen oder Leistungsversprechen."
       ],
       "links": []
     },
     {
-      "heading": "Deutschsprachige Fragen eigenständig behandeln",
+      "heading": "Mehr als eine Webadresse",
       "paragraphs": [
-        "Wer nach einem deutschen Fachbegriff sucht, benötigt häufig mehr als die Übersetzung eines englischen Eintrags. Deutsche Wörterbücher, fachsprachliche Kontexte und Bezeichnungen können eine eigenständige Aufgabe bilden, auch wenn beide Seiten denselben chemischen Themenbereich berühren.",
-        "Die englische Startseite bietet einen Überblick über das Projekt. Diese Seite richtet sich an deutschsprachige Leserinnen und Leser und erläutert die für ihre Fragen wichtigen Belegarten, ohne ein ungeprüftes sprachliches Verhältnis als chemische Tatsache auszugeben."
+        "Zur Domain gehört ein aufgebautes Referenzprojekt mit englischen und deutschen Inhalten, Terminologiestruktur, Gestaltungssystem und Regeln zur Quellenprüfung. Die bestehende Arbeit bleibt für die Prüfung durch Interessenten erhalten.",
+        "Das Projekt wird nicht als vollständig unabhängig begutachtete Datenbank oder nachgewiesen rentables Unternehmen angeboten. Der konkrete Umfang und die übertragbaren Rechte werden in einer möglichen Vereinbarung festgelegt."
       ],
       "links": [
         {
+          "path": "/de/glossary/",
+          "label": "Glossar (Deutsch)"
+        },
+        {
+          "path": "/sources/",
+          "label": "Quellen (Englisch)"
+        },
+        {
+          "path": "/methodology/",
+          "label": "Methodik (Englisch)"
+        },
+        {
           "path": "/",
-          "label": "English overview"
+          "label": "English"
         }
       ]
     },
     {
-      "heading": "Herausgeber und Grenzen",
+      "heading": "Zum Erwerb verfügbar",
       "paragraphs": [
-        "BISULFID ist ein Referenzprojekt von Sohadot (sohadot.com). Die Erwähnung von IUPAC, Wörterbüchern, Datenbanken und Fachverlagen dient der Quellenzuordnung, nicht der Behauptung einer Förderung oder institutionellen Verbindung. Eine unabhängige wissenschaftliche Begutachtung wird nur genannt, wenn sie tatsächlich vorliegt.",
-        "Das Projekt dient der fachsprachlichen und wissenschaftlichen Orientierung. Es ersetzt weder Sicherheitsdatenblätter noch medizinische, rechtliche oder industrielle Beratung. Für gefährdungsrelevante Entscheidungen sind die einschlägigen Originalunterlagen und qualifizierte Fachleute maßgeblich."
+        "Sohadot (sohadot.com) nimmt ernsthafte Anfragen zum Erwerb von BISULFID.COM und des bestehenden Referenzprojekts entgegen. Ein Festpreis ist nicht veröffentlicht. Kaufpreis, Umfang und Rechte werden zwischen den Parteien vereinbart.",
+        "Für den Domaintransfer kommt Escrow.com infrage, vorbehaltlich der dortigen Voraussetzungen, Gebühren und vereinbarten Konditionen. Nach Einigung sichert der Dienst die Zahlung, bevor die Domain übertragen und das Geld gemäß den Vertragsbedingungen freigegeben wird. Über diese Seite wird keine Transaktion oder Zahlung ausgelöst."
       ],
       "links": [
         {
-          "path": "/methodology/",
-          "label": "Redaktionelle Grundsätze (Englisch)"
+          "path": "mailto:agent@sohadot.com",
+          "label": "Sohadot kontaktieren — agent@sohadot.com"
+        },
+        {
+          "path": "/acquire/",
+          "label": "Erwerbsdetails (Englisch)"
+        },
+        {
+          "path": "https://www.escrow.com/domains/how-it-works",
+          "label": "Offizielle Anleitung zum Domain-Escrow (Englisch)"
         }
       ]
     }
@@ -146,11 +153,19 @@
     "nav": [
       {
         "path": "/de/",
-        "label": "Startseite"
+        "label": "BISULFID.COM"
+      },
+      {
+        "path": "/acquire/",
+        "label": "Erwerb"
+      },
+      {
+        "path": "/sources/",
+        "label": "Quellen"
       },
       {
         "path": "/methodology/",
-        "label": "Methodik (Englisch)"
+        "label": "Methodik"
       },
       {
         "path": "/de/glossary/",
@@ -161,6 +176,15 @@
         "label": "English"
       }
     ],
-    "identity": "BISULFID — ein Referenzprojekt von Sohadot"
+    "identity": "BISULFID.COM — ein wissenschaftliches digitales Asset von Sohadot"
+  },
+  "presentation": "acquisition_landing",
+  "primary_action": {
+    "path": "mailto:agent@sohadot.com",
+    "label": "Übernahmeanfrage stellen"
+  },
+  "secondary_action": {
+    "path": "/acquire/",
+    "label": "Digitales Asset entdecken"
   }
 }

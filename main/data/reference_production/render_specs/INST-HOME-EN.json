@@ -1,31 +1,30 @@
 {
   "spec_id": "INST-HOME-EN",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "status": "preview",
   "page_class": "institutional",
   "institutional_function": "gateway_home",
   "route_id": "home",
   "language": "en",
-  "purpose": "English editorial and evidence-methodology gateway by Sohadot (sohadot.com); no unverified chemical identity claim and no dependence on unreleased governed reference routes.",
+  "purpose": "Owner-directed commercial concept gateway for an existing reference asset, with documentary lexical source navigation and prospective uses. No new chemical identity or performance claim, no transaction initiated.",
   "seo": {
-    "title": "BISULFID — Sulfur Chemistry Terms & Scientific Sources",
-    "description": "Explore how BISULFID examines sulfur chemistry names, English and German terminology, source authority and the limits of evidence.",
+    "title": "BISULFID.COM — Scientific Domain & Reference Asset Available for Acquisition",
+    "description": "Bisulfid.com: an eight-letter .com rooted in documented German chemistry vocabulary. Explore conceptual uses and enquire about acquisition through Escrow.com.",
     "search_intents": [
       {
-        "query_class": "navigational / brand",
+        "query_class": "navigational / acquisition",
         "examples": [
-          "bisulfid",
-          "bisulfid.com"
+          "Bisulfid.com",
+          "acquire Bisulfid"
         ],
-        "intent": "reach the site and understand what it is"
+        "intent": "Evaluate a scientific digital asset and enquire about acquisition"
       },
       {
-        "query_class": "routing",
+        "query_class": "documentary",
         "examples": [
-          "bisulfid meaning",
-          "bisulfid vs bisulfide"
+          "Bisulfid German chemistry term"
         ],
-        "intent": "served by the terminology reference /bisulfid-vs-bisulfide/; the homepage routes there"
+        "intent": "Locate documentary evidence of German technical usage"
       }
     ],
     "json_ld": {
@@ -39,83 +38,83 @@
     },
     "hreflang": "reciprocal en <-> de with x-default -> /, emitted only because INST-HOME-DE declares the same set (render_institutional_preview.alternates)"
   },
-  "h1": "BISULFID",
-  "lead": "An evidence-conscious reference project for sulfur chemistry: chemical names, their possible meanings, and the sources needed to tell a supported definition from an assumption.",
+  "h1": "BISULFID.COM",
+  "lead": "A documented German scientific term. An eight-letter .com. A distinctive name for the next generation of sulfur chemistry and materials intelligence.",
   "sections": [
     {
-      "heading": "The question behind our name",
+      "heading": "A name with a scientific past",
       "paragraphs": [
-        "Bisulfid and bisulfide differ by one letter. That similarity alone cannot establish a shared chemical meaning or a standard translation. Before treating two terms as equivalent, we ask what entity a source names, what language it covers and whether it is describing usage or recommending nomenclature.",
-        "The BISULFID research method keeps dictionary definitions, database synonyms, standards and technical uses distinct. It records what the cited source actually supports and leaves an unresolved interpretation open instead of filling the gap with a confident-sounding guess."
+        "Bisulfid is attested in German specialist vocabulary, not a fabricated brand spelling. Langenscheidt lists it in its chemistry translation entry for disulfide; Unseld's medical dictionary records the German term opposite the French bisulfure. A historical German edition of William Ramsay's Moderne Chemie also uses the word in a molybdenum sulfide discussion.",
+        "These references establish documentary usage, not a universal chemical definition or a preferred contemporary nomenclature. The name can stand for an interdisciplinary scientific brand without implying that every similar sulfur term denotes the same substance."
       ],
       "links": [
         {
-          "path": "/sources/",
-          "label": "Explore source types and provenance"
-        }
-      ]
-    },
-    {
-      "heading": "Different sources answer different questions",
-      "paragraphs": [
-        "A dictionary documents recorded meanings. A chemical database associates terms and synonyms with an identified record. A nomenclature recommendation supplies naming conventions for specified chemical entities. Primary research can report experimentally measured properties of particular material forms. These sources are not interchangeable.",
-        "A synonym in a database is not necessarily a preferred systematic name. A word missing from a particular dictionary is not proved absent from every technical text. BISULFID is designed to make these distinctions visible where they matter to the reader."
-      ],
-      "links": [
-        {
-          "path": "/methodology/",
-          "label": "Read our reference methodology"
-        }
-      ]
-    },
-    {
-      "heading": "How evidence becomes a reference",
-      "paragraphs": [
-        "A defensible reference links each substantive statement to an identifiable source and an appropriate passage, record field or measured value. It records its provenance and the scope in which it is admissible. Where two measurements arise from different studies, the original conditions and reporting precision remain part of the explanation.",
-        "BISULFID distinguishes documentary verification from independent human peer review, and technical evidence checks from publication authorization. Neither a citation list nor an automated validation badge should be mistaken for proof that an external specialist has signed off on every claim."
-      ],
-      "links": [
-        {
-          "path": "/sources/",
-          "label": "Source discipline"
+          "path": "https://de.langenscheidt.com/englisch-deutsch/disulfide",
+          "label": "Langenscheidt — chemistry dictionary"
         },
         {
-          "path": "/methodology/",
-          "label": "Verification process"
+          "path": "https://api.pageplace.de/preview/DT0400.9783804750913_A43237385/preview-9783804750913_A43237385.pdf#page=60",
+          "label": "Unseld — medical dictionary, printed p. 45"
+        },
+        {
+          "path": "https://repozytorium.biblos.pk.edu.pl/redo/resources/39354/file/scans/DEFAULT/OCR_rezultaty/100000297599_A_v1_200dpi_q60.pdf#page=196",
+          "label": "Ramsay — Moderne Chemie, printed p. 186"
         }
       ]
     },
     {
-      "heading": "Identity, structure and material form",
+      "heading": "Concepts the name could support",
       "paragraphs": [
-        "A chemical formula does not describe every structural form and property of a material. A reference to a bulk crystal, a polytype or a single layer can require different supporting data. Reporting a value without its scope makes the claim less useful, even when the number itself was transcribed correctly.",
-        "The atlas develops scientifically focused compound records with this distinction in mind. An internal draft is not represented here as a published, reviewed reference; older public pages may predate the present evidence checks. The project favors improving appropriate existing pages over issuing several lightly rewritten copies."
+        "Materials science and nanotechnology — a research or knowledge platform focused on sulfide materials, layered materials, catalytic research, energy storage and next-generation electronics.",
+        "Industrial chemistry and mineral intelligence — a specialist information brand for sulfur compounds, mining and metallurgy, industrial materials, specialty chemicals, and responsible procurement knowledge.",
+        "Biochemistry and pharmaceutical research — a reference, data or education platform exploring sulfur chemistry, disulfide bonds and molecular structures.",
+        "Scientific information and AI — a technical terminology resource, multilingual knowledge graph, reference intelligence platform, research discovery product or scientific publishing brand. These are potential applications, not operating services or claims about chemical performance."
       ],
       "links": []
     },
     {
-      "heading": "English and German reference questions",
+      "heading": "An existing digital asset, not just a name",
       "paragraphs": [
-        "A German technical expression cannot be validated simply by translating a similar English word. German lexicography and usage sometimes require their own evidence and distinctions. The German entry page therefore addresses terminology questions for German-language readers rather than presenting a word-for-word imitation of the English gateway.",
-        "Both languages are organized around the same editorial discipline: identify the question, cite the relevant source, distinguish established information from open interpretation, and avoid inventing chemical equivalence or unnecessary sibling URLs."
+        "The offer brings together the .com domain and a developed sulfur-chemistry reference architecture, including an existing English and German corpus, terminology structure, design system, and source-governance work. The earlier project is preserved for a prospective buyer's assessment.",
+        "The asset is not represented as a fully peer-reviewed database or a proven commercial business. A buyer can assess the existing public project and agree the scope and rights of deliverables in the acquisition agreement."
       ],
       "links": [
         {
+          "path": "/glossary/",
+          "label": "Explore terminology"
+        },
+        {
+          "path": "/sources/",
+          "label": "Source methodology"
+        },
+        {
+          "path": "/methodology/",
+          "label": "Reference framework"
+        },
+        {
           "path": "/de/",
-          "label": "Deutschsprachiger Einstieg"
+          "label": "Deutsch"
         }
       ]
     },
     {
-      "heading": "Publisher and limits",
+      "heading": "Available for acquisition",
       "paragraphs": [
-        "BISULFID is a reference initiative of Sohadot (sohadot.com). Naming IUPAC, dictionaries, databases, publishers or research institutions as evidence sources does not imply sponsorship, endorsement or organizational affiliation. The site does not claim an independent expert assessment that has not taken place.",
-        "The atlas offers terminology and research orientation, not chemical handling, exposure-control, medical, regulatory, procurement or investment instructions. Decisions involving safety or regulated uses require the applicable original documents and qualified professionals."
+        "Sohadot (sohadot.com) welcomes serious enquiries about acquiring BISULFID.COM and its developed reference asset. No fixed asking price is published. Please describe your intended use and proposal; the commercial terms, deliverables and transfer scope are subject to agreement.",
+        "A domain transaction can be completed through Escrow.com, subject to its eligibility, fees and agreed terms. The buyer and seller first agree the terms, the escrow service secures payment, then the domain is transferred and funds are released according to the transaction agreement. No escrow transaction or payment is initiated by this page."
       ],
       "links": [
         {
-          "path": "/methodology/",
-          "label": "Editorial principles"
+          "path": "mailto:agent@sohadot.com",
+          "label": "Contact Sohadot — agent@sohadot.com"
+        },
+        {
+          "path": "/acquire/",
+          "label": "Existing acquisition details"
+        },
+        {
+          "path": "https://www.escrow.com/domains/how-it-works",
+          "label": "How domain escrow works — official guide"
         }
       ]
     }
@@ -125,7 +124,11 @@
   "nav": [
     {
       "path": "/",
-      "label": "BISULFID"
+      "label": "BISULFID.COM"
+    },
+    {
+      "path": "/acquire/",
+      "label": "Acquire"
     },
     {
       "path": "/sources/",
@@ -153,15 +156,19 @@
     "nav": [
       {
         "path": "/",
-        "label": "Home"
+        "label": "BISULFID.COM"
       },
       {
-        "path": "/methodology/",
-        "label": "Methodology"
+        "path": "/acquire/",
+        "label": "Acquire"
       },
       {
         "path": "/sources/",
         "label": "Sources"
+      },
+      {
+        "path": "/methodology/",
+        "label": "Methodology"
       },
       {
         "path": "/glossary/",
@@ -172,6 +179,15 @@
         "label": "Deutsch"
       }
     ],
-    "identity": "BISULFID — a Sohadot reference initiative for sulfur chemistry"
+    "identity": "BISULFID.COM — a scientific digital asset of Sohadot"
+  },
+  "presentation": "acquisition_landing",
+  "primary_action": {
+    "path": "mailto:agent@sohadot.com",
+    "label": "Make an acquisition enquiry"
+  },
+  "secondary_action": {
+    "path": "/acquire/",
+    "label": "Explore the asset"
   }
 }
