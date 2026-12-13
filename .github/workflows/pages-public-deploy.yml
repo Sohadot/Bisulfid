@@ -12,7 +12,7 @@ name: Pages public deploy
 
 on:
   workflow_dispatch:
-  # One-time owner-authorized homepages release on the exact tagged main merge.
+  # One-time owner-authorized homepage releases on exact tagged main merges.
   # No routine main push may deploy the public corpus automatically.
   push:
     branches:
@@ -32,9 +32,10 @@ concurrency:
 
 jobs:
   deploy-public-foundation:
-    # Existing manual workflow stays available. Automatic release occurs ONLY for
-    # the 2026-10-31 Sohadot owner-authorized homepages merge marker, not future edits.
-    if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[SOHADOT-HOMEPAGE-RELEASE-2026-10-31]')) }}
+    # Existing manual and historical October release remain unchanged.
+    # December release requires BOTH its explicit marker and the exact reviewed
+    # pre-merge main SHA, so subsequent normal merges cannot reuse it.
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && (contains(github.event.head_commit.message, '[SOHADOT-HOMEPAGE-RELEASE-2026-10-31]') || (github.event.before == '4d3b87b66ae0d5b1043bfbd28adf08ee5b2d12dd' && contains(github.event.head_commit.message, '[SOHADOT-BISULFID-ACQUISITION-RELEASE-2026-12-13]')))) }}
     name: Deploy site/public foundation to GitHub Pages
     runs-on: ubuntu-latest
     environment:
