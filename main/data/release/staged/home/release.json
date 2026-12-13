@@ -1,6 +1,6 @@
 {
  "page": "/",
- "spec": "INST-HOME-EN@1.5.0",
+ "spec": "INST-HOME-EN@1.5.1",
  "kind": "institutional",
  "publication_dependencies": [],
  "dependency_rule": "publish only after every listed governed reference is itself public (otherwise the page would point readers at legacy pages it describes as governed)"

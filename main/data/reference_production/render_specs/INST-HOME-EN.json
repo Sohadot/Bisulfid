@@ -1,6 +1,6 @@
 {
   "spec_id": "INST-HOME-EN",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "status": "preview",
   "page_class": "institutional",
   "institutional_function": "gateway_home",
@@ -189,5 +189,12 @@
   "secondary_action": {
     "path": "/acquire/",
     "label": "Explore the asset"
+  },
+  "social_image": {
+    "path": "/assets/bisulfid-design-system/bisulfid-acquisition-social-2026-12.jpg",
+    "width": 1200,
+    "height": 630,
+    "mime": "image/jpeg",
+    "alt": "BISULFID.COM — a scientific digital asset available for acquisition, illustrated by metallic layered crystals with sulfur-yellow accents."
   }
 }

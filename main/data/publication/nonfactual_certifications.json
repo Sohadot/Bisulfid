@@ -1,6 +1,6 @@
 {
   "registry_id": "CONTRACT-C-R11-NONFACTUAL-CERTIFICATIONS",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "governed_by": [
     "scripts/governance_scaffolding/contract_c_derive.py (rule R11)",
     "main/data/distinctiveness/institutional_surface_registry.json",
@@ -20,6 +20,114 @@
     "gate12i_evidence"
   ],
   "certifications": [
+    {
+      "certification_id": "R11-HOME-EN-002",
+      "path": "/",
+      "institutional_function": "gateway_home",
+      "governance": "governed",
+      "validation": "validated",
+      "release": "authorized",
+      "status": "certified",
+      "certified_by": "Sohadot (sohadot.com)",
+      "certified_on": "2026-12-13",
+      "gate12i_evidence": {
+        "spec": "main/data/reference_production/render_specs/INST-HOME-EN.json",
+        "preview": "main/data/reference_production/previews/home/index.html",
+        "assessment": "PR #123 exact-head CI plus full public surface gate; prior CI run 49077332836 passed for b479fc1064b22e709419926cd9af13f1265528b5, not the final social-card revision.",
+        "result": "Fresh exact-head full public-surface validation required before merge; no final PASS asserted by this record."
+      },
+      "non_factual_basis": "Publisher gateway offering the existing digital asset and describing prospective applications, not offering scientific products or making a chemical identity, standardized nomenclature, toxicity, industrial performance, revenue or valuation claim. Named documentary source links establish the context of attested German wording only. The generated social image is illustrative, not a micrograph or verified molecular structure. The lexical attribution is bounded and documented in HOMEPAGE_CLAIM_AUDIT.json; it is not a scientific-reference release. The current owner explicitly authorized publication and requested social link imagery.",
+      "owner_actions_required": [],
+      "would_derive_if_certified": "R11 -> (public_indexable, index_approved)",
+      "release_candidate": {
+        "html": "main/data/release/staged/home/index.html",
+        "manifest": "main/data/release/staged/home/release.json",
+        "spec": "main/data/reference_production/render_specs/INST-HOME-EN.json",
+        "spec_version": "1.5.1",
+        "social_image": "site/public/assets/bisulfid-design-system/bisulfid-acquisition-social-2026-12.jpg",
+        "social_image_sha256": "d521f19e5b875a10aec540c87aca5d212720c3de39d8e4eb1fa4c7e33fbef081"
+      },
+      "owner_review_checklist": [
+        {
+          "item": "Commercial homepage and publication",
+          "status": "Explicit project-owner approval on 2026-12-13 to merge for publication, after review of the proposed scope and report; no invented attestation of pixel-by-pixel inspection.",
+          "evidence": "DECISION_LOG.md"
+        },
+        {
+          "item": "Documentary source attribution, conceptual applications and owner identity",
+          "status": "Direct documentary source checks and editorial review; no scientific standard or expert approval claimed.",
+          "evidence": "main/data/release/HOMEPAGE_CLAIM_AUDIT.json"
+        },
+        {
+          "item": "Social image",
+          "status": "Owner requested elegant sharing image. Created for this asset, visually inspected; 1200 x 630 JPEG; no external tracking or scientific claims.",
+          "evidence": "site/public/assets/bisulfid-design-system/bisulfid-acquisition-social-2026-12.jpg"
+        },
+        {
+          "item": "Technical veto",
+          "status": "Fresh exact-head CI and full public-surface Gate 12-I must pass; existing deploy gate remains mandatory.",
+          "evidence": ".github/workflows/corpus-governance-ci.yml"
+        }
+      ],
+      "how_to_certify": "Owner explicitly authorized merge for publication and requested social imagery. Sohadot is the organizational publisher; this authorization is not independent scientific review. All existing technical release vetoes remain mandatory.",
+      "certification_kind": "organizational_publisher_editorial_approval",
+      "publisher_authorization_basis": "Explicit project-owner direction on 2026-12-13: approve the commercial homepages for merge and publication, include an elegant professional social share image on GitHub linked to the site. Prior 2026-10-31 certifications are preserved verbatim in historical_certifications."
+    },
+    {
+      "certification_id": "R11-HOME-DE-002",
+      "path": "/de/",
+      "institutional_function": "gateway_home",
+      "governance": "governed",
+      "validation": "validated",
+      "release": "authorized",
+      "status": "certified",
+      "certified_by": "Sohadot (sohadot.com)",
+      "certified_on": "2026-12-13",
+      "gate12i_evidence": {
+        "spec": "main/data/reference_production/render_specs/INST-HOME-DE.json",
+        "preview": "main/data/reference_production/previews/de/index.html",
+        "assessment": "PR #123 exact-head CI plus full public surface gate; prior CI run 49077332836 passed for b479fc1064b22e709419926cd9af13f1265528b5, not the final social-card revision.",
+        "result": "Fresh exact-head full public-surface validation required before merge; no final PASS asserted by this record."
+      },
+      "non_factual_basis": "Publisher gateway offering the existing digital asset and describing prospective applications, not offering scientific products or making a chemical identity, standardized nomenclature, toxicity, industrial performance, revenue or valuation claim. Named documentary source links establish the context of attested German wording only. The generated social image is illustrative, not a micrograph or verified molecular structure. The lexical attribution is bounded and documented in HOMEPAGE_CLAIM_AUDIT.json; it is not a scientific-reference release. The current owner explicitly authorized publication and requested social link imagery.",
+      "owner_actions_required": [],
+      "would_derive_if_certified": "R11 -> (public_indexable, index_approved)",
+      "release_candidate": {
+        "html": "main/data/release/staged/de/index.html",
+        "manifest": "main/data/release/staged/de/release.json",
+        "spec": "main/data/reference_production/render_specs/INST-HOME-DE.json",
+        "spec_version": "1.4.1",
+        "social_image": "site/public/assets/bisulfid-design-system/bisulfid-acquisition-social-2026-12.jpg",
+        "social_image_sha256": "d521f19e5b875a10aec540c87aca5d212720c3de39d8e4eb1fa4c7e33fbef081"
+      },
+      "owner_review_checklist": [
+        {
+          "item": "Commercial homepage and publication",
+          "status": "Explicit project-owner approval on 2026-12-13 to merge for publication, after review of the proposed scope and report; no invented attestation of pixel-by-pixel inspection.",
+          "evidence": "DECISION_LOG.md"
+        },
+        {
+          "item": "Documentary source attribution, conceptual applications and owner identity",
+          "status": "Direct documentary source checks and editorial review; no scientific standard or expert approval claimed.",
+          "evidence": "main/data/release/HOMEPAGE_CLAIM_AUDIT.json"
+        },
+        {
+          "item": "Social image",
+          "status": "Owner requested elegant sharing image. Created for this asset, visually inspected; 1200 x 630 JPEG; no external tracking or scientific claims.",
+          "evidence": "site/public/assets/bisulfid-design-system/bisulfid-acquisition-social-2026-12.jpg"
+        },
+        {
+          "item": "Technical veto",
+          "status": "Fresh exact-head CI and full public-surface Gate 12-I must pass; existing deploy gate remains mandatory.",
+          "evidence": ".github/workflows/corpus-governance-ci.yml"
+        }
+      ],
+      "how_to_certify": "Owner explicitly authorized merge for publication and requested social imagery. Sohadot is the organizational publisher; this authorization is not independent scientific review. All existing technical release vetoes remain mandatory.",
+      "certification_kind": "organizational_publisher_editorial_approval",
+      "publisher_authorization_basis": "Explicit project-owner direction on 2026-12-13: approve the commercial homepages for merge and publication, include an elegant professional social share image on GitHub linked to the site. Prior 2026-10-31 certifications are preserved verbatim in historical_certifications."
+    }
+  ],
+  "historical_certifications": [
     {
       "certification_id": "R11-HOME-EN-001",
       "path": "/",

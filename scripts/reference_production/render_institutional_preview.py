@@ -97,6 +97,39 @@ def link_ok(path):
 RELEASE_DIR = os.path.join(DATA, "release", "staged")
 
 
+def social_metadata(spec):
+    """Only the approved acquisition homepages may advertise this repository-local card."""
+    social = spec.get("social_image")
+    if social is None:
+        return ""
+    if (spec.get("presentation") != "acquisition_landing"
+            or spec.get("spec_id") not in ("INST-HOME-EN", "INST-HOME-DE")
+            or social.get("path") != "/assets/bisulfid-design-system/bisulfid-acquisition-social-2026-12.jpg"
+            or (social.get("width"), social.get("height"), social.get("mime")) != (1200, 630, "image/jpeg")
+            or not social.get("alt")):
+        raise RenderError("unapproved social image metadata")
+    if not os.path.isfile(os.path.join(ROOT, "site", "public", social["path"].lstrip("/"))):
+        raise RenderError("social image missing from the public tree")
+    seo = spec["seo"]
+    img = SITE + social["path"]
+    locale, alternate = ("de_DE", "en_US") if spec["language"] == "de" else ("en_US", "de_DE")
+    properties = [
+        ("og:type", "website"), ("og:site_name", "BISULFID.COM"),
+        ("og:title", seo["title"]), ("og:description", seo["description"]),
+        ("og:url", SITE + spec["path"]), ("og:locale", locale), ("og:locale:alternate", alternate),
+        ("og:image", img), ("og:image:secure_url", img), ("og:image:type", social["mime"]),
+        ("og:image:width", str(social["width"])), ("og:image:height", str(social["height"])),
+        ("og:image:alt", social["alt"]),
+    ]
+    twitter = [
+        ("twitter:card", "summary_large_image"), ("twitter:title", seo["title"]),
+        ("twitter:description", seo["description"]), ("twitter:image", img), ("twitter:image:alt", social["alt"]),
+    ]
+    e = html.escape
+    return "".join(f'\n  <meta property="{e(k)}" content="{e(v)}">' for k, v in properties) + "".join(
+        f'\n  <meta name="{e(k)}" content="{e(v)}">' for k, v in twitter)
+
+
 def build(spec, release=False):
     """Preview (noindex, outside the site) or RELEASE candidate: same body, directives from the
     publication authority, the site footer, and a list of links whose destinations are governed
@@ -159,7 +192,7 @@ def build(spec, release=False):
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{e(seo['title'])}</title>
-  <meta name="description" content="{e(seo['description'])}">
+  <meta name="description" content="{e(seo['description'])}">{social_metadata(spec)}
   <meta name="robots" content="{e(robots)}">
   <link rel="canonical" href="{e(canonical)}">{hl}
   <link rel="stylesheet" href="/assets/bisulfid-design-system/bisulfid-frame.css">{acquisition_style}
