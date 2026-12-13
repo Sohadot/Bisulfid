@@ -1,0 +1,134 @@
+{
+ "capture_id": "MOS2-RECAPTURE-2026-12-13",
+ "generated_by": "scripts/reference_production/recapture_mos2_values.py",
+ "note": "Append-only live re-verification of stored evidence values. A match confirms the stored value still equals the source on this date; it does not lock the source (source_lock_status stays candidate).",
+ "captures": {
+  "EVD-MOS2-STRUCTURE-DICKINSON": {
+   "url": "https://www.crystallography.net/cod/1010993.cif",
+   "http_status": 503,
+   "retrieved_at_utc": "2026-12-13T08:10:24Z",
+   "retrieved_on": "2026-12-13",
+   "bytes": 91,
+   "content_verified": false,
+   "content_check": "HTTP 503",
+   "fields": [
+    {
+     "field": "_symmetry_space_group_name_H-M",
+     "stored": "P 63/m m c",
+     "live": null,
+     "match": false
+    },
+    {
+     "field": "_space_group_IT_number",
+     "stored": "194",
+     "live": null,
+     "match": false
+    },
+    {
+     "field": "_cell_length_a",
+     "stored": "3.15(2)",
+     "live": null,
+     "match": false
+    },
+    {
+     "field": "_cell_length_c",
+     "stored": "12.30(7)",
+     "live": null,
+     "match": false
+    },
+    {
+     "field": "_chemical_name_mineral",
+     "stored": "Molybdenite",
+     "live": null,
+     "match": false
+    }
+   ]
+  },
+  "EVD-MOS2-STRUCTURE-ACTACRYST": {
+   "url": "https://www.crystallography.net/cod/9007660.cif",
+   "http_status": 503,
+   "retrieved_at_utc": "2026-12-13T08:10:24Z",
+   "retrieved_on": "2026-12-13",
+   "bytes": 91,
+   "content_verified": false,
+   "content_check": "HTTP 503",
+   "fields": [
+    {
+     "field": "_symmetry_space_group_name_H-M",
+     "stored": "P 63/m m c",
+     "live": null,
+     "match": false
+    },
+    {
+     "field": "_cell_length_a",
+     "stored": "3.161",
+     "live": null,
+     "match": false
+    },
+    {
+     "field": "_cell_length_c",
+     "stored": "12.295",
+     "live": null,
+     "match": false
+    },
+    {
+     "field": "_chemical_name_mineral",
+     "stored": "Molybdenite",
+     "live": null,
+     "match": false
+    }
+   ]
+  },
+  "EVD-MOS2-FORMULA-PUBCHEM": {
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/14823/property/MolecularFormula,MolecularWeight,Title/JSON",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-12-13T08:10:24Z",
+   "retrieved_on": "2026-12-13",
+   "bytes": 205,
+   "content_verified": true,
+   "content_check": "PUG REST PropertyTable for CID 14823",
+   "fields": [
+    {
+     "field": "MolecularFormula",
+     "stored": "MoS2",
+     "live": "MoS2",
+     "match": true
+    },
+    {
+     "field": "MolecularWeight",
+     "stored": "160.1",
+     "live": "160.1",
+     "match": true
+    }
+   ],
+   "sha256": "e29c339082d71ffe384bcbf170c347bc05edbac71127e50dfcf124ef45332eb4",
+   "raw_artifact": "main/data/evidence/raw_captures/2026-12-13/EVD-MOS2-FORMULA-PUBCHEM.json"
+  },
+  "EVD-MOS2-FORMULA-NIST": {
+   "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=1317-33-5",
+   "http_status": 200,
+   "retrieved_at_utc": "2026-12-13T08:10:24Z",
+   "retrieved_on": "2026-12-13",
+   "bytes": 14189,
+   "content_verified": true,
+   "content_check": "WebBook record for CAS 1317-33-5",
+   "fields": [
+    {
+     "field": "Formula",
+     "stored": "MoS2",
+     "live": "MoS2",
+     "match": true
+    },
+    {
+     "field": "molecularWeight",
+     "stored": "160.09",
+     "live": "160.09",
+     "match": true
+    }
+   ],
+   "sha256": "c188f4b52ae93aaca78700cc1a4dfc9aeb05914f29738206a368c49b248595a8",
+   "raw_artifact": null,
+   "raw_artifact_note": "bytes not retained (NIST Standard Reference Data copyright); SHA-256, byte count and URL are the audit reference"
+  }
+ }
+}
